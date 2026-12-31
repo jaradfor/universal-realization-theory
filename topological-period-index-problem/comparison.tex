@@ -1,0 +1,418 @@
+\section{Period four and the eight-dimensional bound}\label{four}
+The convention for the index in \cite[(1.1)--(1.4), pp.~4531--4532]{Gu2}
+is the same gcd of unitary matrix sizes used here. Theorem 1.3
+and Proposition 1.4 there give the divisor $\gcd(3,n)n^3$ when
+$4\mid n$ and equality on the universal eight-skeleton. We first
+isolate the numerical issue. It can be tested on a three by three
+integer matrix.
+
+\begin{proposition}[Degrees in dimensions seven and eight]\label{eight}
+On $C_3(4)$ and on $C_3(4)\vee S^8$ the degrees of a generator
+are exactly $128\Z_{>0}$ and those of twice a generator are
+$16\Z_{>0}$. For any $n>1$ the index of the universal
+Bockstein on the seven- and eight-skeleta is
+$\gcd(2,n)\gcd(3,n)n^3$. On $D$ the differential $d_7^{0,0}$
+for $\beta$ fills its target, which is the entire group
+$H^7(D;\Z)\simeq\Z/(n\gcd(3,n))$.
+\end{proposition}
+\begin{proof}
+Take $m=3$, $n=4$ and $k=1$. The overlap requires $r(1+t)$, and
+\[
+ (1+t)^{1/4}=1+\tfrac14t-\tfrac3{32}t^2+\tfrac7{128}t^3
+ \pmod {t^4}.
+\]
+There is an integral certificate which dispenses with rational
+inversion. In the basis $t,t^2,t^3$ the columns of pullback are the
+first three powers of $4t+6t^2+4t^3$. The rank terms cancel, so
+the equation is
+\[
+ Av=(r,0,0)^{\mathsf T},\qquad
+ A=\begin{pmatrix}4&0&0\\6&16&0\\4&48&64\end{pmatrix}.
+\]
+The two identities
+\[
+ (7,-6,2)A=(0,0,128),\qquad
+ A(32,-12,7)^{\mathsf T}=(128,0,0)^{\mathsf T}
+\]
+give $128\mid 7r$ and an integral preimage at $128$. Lemma~\ref{cut}
+is what specifies the right hand side. The stable range on $\CP^3$
+turns the preimage into an actual solution. Thus every degree is
+divisible by $128$ and the first occurs. For twice the generator
+the first degree is $16$.
+
+As a check independent of the $K$-theory lattice, write $c_i(E)=a_i h^i$.
+Equation \eqref{cut-eq} implies
+\[
+ a_1=r/4,\qquad a_2=r(r-1)/32,\qquad
+ a_3=r(r-1)(r-2)/384 .
+\]
+Integrality successively forces $4\mid r$, $32\mid r$, $64\mid r$.
+If $v_2(r)=6$, then $a_1,a_2$ are even and $a_3$ is odd, impossible
+since
+$\Sq^2\bar c_2=\bar c_1\bar c_2+\bar c_3$ and $\bar h^3\ne0$.
+Indeed on splitting into lines the Cartan formula squares one
+root in each pair, and the triple terms cancel on the right.
+At $64$ the three coefficients are $16,126,651$.
+
+Restriction and retraction preserve the degree set on wedging
+with $S^8$. For arbitrary $n$ the universal index is $R_3(n)$ by
+the skeletal calculation in Section~\ref{upper}. To see the
+surjectivity assertion, use the homology Serre sequence of
+\begin{equation}\label{rho}
+          K(\Z,2)\xrightarrow{n}K(\Z,2)
+                         \xrightarrow{\rho}D ,
+\end{equation}
+where $\rho$ is reduction. One has $H_1(D;\Z)=H_3(D;\Z)=0$.
+For the latter, start with $S^2$ with a $3$-cell attached by
+degree $n$ and kill the higher homotopy by cells of dimension
+at least four. The cellular boundary out of degree three is
+already injective. The edge to $H_6(D;\Z)$ is onto, since from
+$(6,0)$ the only possibly nonzero targets would involve
+$H_3(D)$ or $H_1(D)$. Thus $H_6(D;\Z)$ is cyclic on $\rho_*z_3$.
+Lemma~\ref{exponent} gives its exact order $b_3(n)$ and the same
+for $H^7(D;\Z)$. The image of $d_7^{0,0}$ already has this
+order by Theorem~\ref{rank-d}, so the page target has lost
+nothing from ordinary cohomology.
+\end{proof}
+
+At four the successive orders are $4,8,4$. Thus the last image
+has order four, whereas \cite[Proposition 1.6, p.~4534]{Gu2}
+gives twice the cyclic group, of order two. More generally the
+difference in the index is a factor of two for every $4\mid n$.
+The general-complex input in \cite[Theorem 2.1]{CGH} is the same
+disputed bound. Nothing about a maximum on closed oriented
+eight-manifolds follows from the cone alone.
+
+\section{The integral obstruction behind the discrepancy}\label{comparison}
+The argument in \cite[pp.~4541--4543]{Gu2} passes from the
+existence of a mod-two preimage to a claim about the reduction
+of an integral class. To test this passage we compute a
+transgression in ordinary cohomology. The computation below
+uses neither the index formula nor a choice between the
+proposed Postnikov invariants.
+
+Fix $n=2^s$, $s\ge2$, and write $N=n^3$, $M_0=2n^2$.
+In \cite[Convention 3.1, p.~4536]{Gu2} the parameter called $m$ there is
+$n^2$, so $mn=N$. We use auxiliary ranks $M$ divisible by $M_0$.
+Let $\mu_n$ be the scalar $n$th roots of unity and put
+\[
+ B_M=B(\SU(M)/\mu_n),\qquad
+ B\SU(M)\longrightarrow B_M\longrightarrow D.
+\]
+The second map classifies the central lifting obstruction. Pushing
+out the central extension along $\mu_n\to\U(1)$ shows that the
+associated projective class is the Bockstein of this label, up to
+the common choice of sign.
+
+\subsection*{The base in low degrees}
+For these $n$ we have
+\begin{equation}\label{base}
+      H^4(D;\Z)=0,\qquad H^7(D;\Z)=\Z/n .
+\end{equation}
+Here is a verification independent of the rank argument.
+Positive rational homology of $D$ vanishes by the path fibration,
+since its loop space $K(\Z/n,1)$ has only torsion in positive
+degrees by the cyclic resolution. The cellular argument in
+Section~\ref{four} gives $H_3(D)=0$, proving the first equality.
+By the edge of \eqref{rho}, $H_6(D)$ is generated by $\rho_*z_3$.
+It is killed by $3n$ since $z_1z_2=3z_3$ and $n\rho_*z_1=0$,
+and by $n^3$ since the composite from the fibre is null.
+The cube of the tautological mod-$n$ class pairs to one modulo
+$n$ with this generator. Since $\gcd(3n,n^3)=n$ for these $n$,
+the order is exactly $n$. Now use universal coefficients.
+
+\subsection*{Normalization of the fourth class}
+Introduce $Q_M=(\SU(M)\times\U(1))/\mu_n$, using the antidiagonal
+embedding. The pair $(zA,z^n)$ identifies this group with
+\[
+ \{(U,w)\in\U(M)\times\U(1):\det U=w^{M/n}\},
+\]
+as is seen by choosing an $n$th root of $w$. On $BQ_M$ denote
+the corresponding bundle and line by $V,T$ and set $x=c_1(T)$.
+Then $c_1(V)=(M/n)x$. The generator $e_M\in H^4(B_M;\Z)$ restricting
+to $c_2$ on $B\SU(M)$ pulls back to
+\begin{equation}\label{normal}
+                      c_2(V)-\binom M2 x^2/n^2 .
+\end{equation}
+Here is a verification of existence and normalization. The sequence
+$B\SU(M)\to BQ_M\to B\U(1)$ gives the integral basis $x^2,c_2(V)$
+in degree four, since $c_2(V)$ extends the fibre generator.
+In $B\U(1)\to BQ_M\to B_M$, the kernel of restriction in degree
+four is precisely the injected base edge. Indeed
+$H^1(B_M;\Z)=H^2(B_M;\Z)=0$ by simple connectivity and
+$\pi_2(B_M)=\Z/n$, so the intermediate term and the possible
+incoming differential to the base edge vanish. On this central
+circle $x$ restricts to $nu$ and $V$ to $M$ copies of the line of
+class $u$. Since $2n^2\mid M$, the kernel is freely generated by
+\eqref{normal}.
+
+Set $Y_M=\hofib(e_M)$ and let $g_M\colon Y_M\to D$ be the induced
+map. Thus $Y_N$ is the space in \cite[(4.7), pp.~4540--4541]{Gu2}, up to sign on the fourth class. Taking the
+two fibres in the other order gives
+\[
+ F_M=\hofib(g_M)\simeq
+ \hofib\bigl(c_2\colon B\SU(M)\longrightarrow K(\Z,4)\bigr).
+\]
+It is $5$-connected and $\pi_6 F_M=\Z$, by stable unitary periodicity
+and the evaluation of $c_2$ on the quaternionic Hopf bundle.
+Choose the integral generator $u_M\in H^6(F_M;\Z)$ by Hurewicz
+with the orientation specified below. Write
+\[
+                   k_M=d_7(u_M)\in H^7(D;\Z).
+\]
+There are no earlier differentials from this source or into this
+target. The restriction image in degree six is precisely
+$\ord(k_M)\Z u_M$. We use compatible Bott generators. By block repetition, for every $l>0$,
+\begin{equation}\label{blocks}
+                              k_{lM}=l k_M .
+\end{equation}
+Indeed the scalar label is preserved, and $e_{lM}$ pulls back to
+$l e_M$ by restriction to $B\SU(M)$. Hence the map induces a map
+of homotopy fibres over $D$. On $\pi_6$ of the fibres it is stable
+direct sum, so pulls $u_{lM}$ back to $l u_M$. Now use naturality.
+
+\begin{proposition}[Integral transgression]\label{nonzero}
+In the integral Serre sequence of $g_{M_0}$ the class $k_{M_0}$ generates $H^7(D;\Z)$. In particular, for any
+generator $R$ of this group, $k_N=(n/2)R$.
+\end{proposition}
+\begin{proof}
+On $Y_M$ let $q_M$ be the degree-six rational projective
+character. Its formula on $BQ_M$ before passing to the fibre is
+\[
+                  [\ch(V)\exp(-c_1(V)/M)]_6 .
+\]
+To see it is defined, the map $B\SU(M)\to B\PU(M)$ is a rational
+cohomology isomorphism since its fibre $B\mu_M$ is rationally
+acyclic. Take the class
+corresponding to $\ch_3$ on $B\SU(M)$. Its formula on $B\U(M)$
+follows by pulling back to $B\SU(M)\times B\U(1)$ under scalar
+multiplication, again a rational equivalence, where the line factor
+cancels.
+
+The restriction of $q_M$ to $F_M$ is the rationalization of an
+integral generator $u_M$. A generator on $S^6$ maps to a stable
+unitary generator, on which $\ch_3$ integrates to one by the triple
+Bott product. This also fixes the signs in \eqref{blocks}.
+Since $D$ is simply connected and rationally acyclic in positive
+degrees, restriction $H^6(Y_M;\Q)\to H^6(F_M;\Q)$ is an isomorphism.
+Thus an integral class restricting to $a u_M$ must rationalize to
+$a q_M$.
+
+On $\CP^3$ take the actual bundle of class
+\[
+                M+\frac{M}{n}t+M\binom{1/n}{2}t^2 .
+\]
+The coefficients are integral and the rank is in the stable range.
+Its determinant is isomorphic to $L^{M/n}$. Choose such an
+isomorphism and set $T=L$, giving a map to $BQ_M$. The character
+agrees with $M\exp(h/n)$ through degree four. Thus \eqref{normal}
+vanishes, integrally since $H^4(\CP^3;\Z)$ is torsion free. A
+nullhomotopy gives a map to $Y_M$. The omitted cubic term computes
+the period of $q_M$ on this map. Using $\ch(t^3)=h^3$ gives
+\begin{equation}\label{evaluation}
+            \int_{\CP^3} q_M
+            =-M\binom{1/n}{3}
+            =-\frac{M(n-1)(2n-1)}{6n^3}.
+\end{equation}
+At $M=M_0$ the denominator reduces to $n$ since the product
+$(n-1)(2n-1)$ is odd and divisible by three. Consequently $n\mid a$.
+The edge description and \eqref{base} give $\ord(k_{M_0})=n$.
+Now $N/M_0=n/2$, proving the proposition by \eqref{blocks}.
+\end{proof}
+
+\subsection*{Which preimage survives?}
+At $n=4$ the evaluations \eqref{evaluation} in ranks $32$ and
+$64$ are $-7/4$ and $-7/2$. For every $n$ in this section,
+$k_N$ has order two but is divisible by two. Write $g=g_N$ and
+let $h'\colon K(\Z,3)\to Y_N$ denote the fibre inclusion for
+$Y_N\to B_N$ as in \cite[(4.9)]{Gu2}. It is different from the
+inclusion $F_N\to Y_N$. Write $\iota_3$ for the integral
+fundamental class of $K(\Z,3)$ and use bars for reduction modulo two.
+
+\begin{theorem}[Integral and mod-two preimages]\label{preimage}
+The image of $H^6(Y_N;\Z)$ in $H^6(F_N;\Z)$ is $2\Z u_N$.
+Write $\rho_2$ for reduction modulo two. There is a class
+$v\in H^6(Y_N;\F_2)$ restricting to $\bar u_N$, and
+\begin{equation}\label{missing}
+\begin{split}
+ H^6(Y_N;\F_2)&=g^*H^6(D;\F_2)\oplus\F_2 v,\\
+ \rho_2 H^6(Y_N;\Z)&=g^*H^6(D;\F_2).
+\end{split}
+\end{equation}
+Every such $v$ satisfies
+\[
+ \beta_2(v)=(n/4)g^*R,\qquad
+ (h')^*v=\overline{\iota_3^2}\ne0,\qquad
+ (h')^*H^6(Y_N;\Z)=0 .
+\]
+The full preimage of the reduced square under $(h')^*$ is the
+coset $v+\rho_2 H^6(Y_N;\Z)$.
+The restriction to $D\times\{0\}$ of the next Postnikov
+invariant over $D\times K(\Z,4)$ is $(n/2)R$.
+\end{theorem}
+
+\begin{proof}
+The integral assertion follows from the edge description and
+Proposition~\ref{nonzero}. Modulo two the fibre generator has
+zero transgression by coefficient naturality since $k_N=2k_{N/2}$
+and $M_0\mid N/2$. There is no later differential. Thus $v$
+exists, and any two choices differ by a class from the base,
+by $5$-connectivity of the fibre. Integral reductions lie in
+the base summand by evenness of the integral edge image. Conversely
+the integral Bockstein of any mod-two class of degree six on $D$
+lies in $H^7(D;\Z)[2]=\langle k_N\rangle$. Its pullback vanishes
+by transgression. Exactness proves the reverse inclusion in
+\eqref{missing}.
+
+The integral Bockstein is nonzero by coefficient exactness.
+In total degree seven for $g$ the base edge is
+$\Z/n$ modulo $k_N$, the term $(1,6)$ vanishes and the fibre
+edge is torsion free. Indeed $H^7(F_N;\Z)$ is torsion free by
+$H_6(F_N;\Z)=\Z$ and universal coefficients. All torsion in
+degree seven therefore lies in the base edge, with unique
+element of order two $(n/4)g^*R$.
+
+To compute $(h')^*$, pull the fibration with fibre $K(\Z,3)$
+back along $B\SU(N)\to B_N$. We obtain a diagram of fibrations
+\[
+ \begin{array}{ccccc}
+ K(\Z,3)&\xrightarrow{\ i\ }& F_N &\longrightarrow& B\SU(N)\\
+ \Vert &&\downarrow &&\downarrow\\
+ K(\Z,3)&\xrightarrow{\ h'\ }& Y_N &\longrightarrow& B_N .
+ \end{array}
+\]
+In total degree six of the top row the only possible positive
+base filtration term is $(6,0)$, by the connectivity of the
+fibre and $H^*(B\SU(N);\Z)=\Z[c_2,\ldots,c_N]$.
+Hence $\ker i^*$ is the image of the base group generated by
+$c_3$. On $F_N$ this class is $2u_N$ since
+$\ch_3=c_3/2$ on $B\SU(N)$ and $H^6(F_N;\Z)$ is free.
+
+Recall that $H^6(K(\Z,3);\Z)=\Z/2$ on $\iota_3^2$.
+In the path fibration the degree-two fibre generator $u$
+transgresses to $\iota_3$. The differential from $u^2$ gives
+$2u\iota_3$ and that from $u\iota_3$ gives $\iota_3^2$.
+Contractibility of the total space forces the induced map
+from $\Z u\iota_3/(2u\iota_3)$ onto the degree-six base
+term to be an isomorphism, as no other differentials can
+remove either group. Thus $i^*u_N=\iota_3^2$, and reduction
+on that order-two group is injective. The diagram gives the two
+restrictions along $h'$. Since $gh'$ is null, \eqref{missing}
+also identifies the full preimage.
+
+Finally the central label and $e_N$ define the fifth Postnikov
+section of $B_N$. They induce isomorphisms on $\pi_2$ and
+$\pi_4$ and the other homotopy groups through degree five
+vanish. Pullback along $D\times\{0\}$ gives $g$.
+Its first relative Postnikov stage has fibre $K(\Z,6)$ and
+is obtained from the path fibration over $K(\Z,7)$. There
+the fibre generator transgresses to the fundamental class.
+Naturality thus identifies the restriction of the invariant
+with $k_N$ up to sign, immaterial for this element of order two.
+\end{proof}
+
+\subsection*{A separate measurement of the mixed term}
+Restriction to $D$ alone says nothing about the coefficient of the
+mixed class. It can be measured on a product of two spheres. Let
+$K=K(\Z,4)$, with fundamental class $\iota_4$, and let $\Gamma_4$
+be the nonzero class in $H^7(K;\Z)=\Z/2$.
+
+\begin{proposition}[The degree-seven invariant]\label{mixed}
+In the coordinates $p=(\lambda_N,e_N)\colon B_N\to D\times K$
+the next Postnikov invariant is, up to overall sign,
+\[
+       \kappa=(n/2)R\times1+\beta\times\iota_4+1\times\Gamma_4 .
+\]
+\end{proposition}
+\begin{proof}
+First, $H^4$ and $H^5$ of $K(\Z,3)$ vanish by the path sequence
+used above. No differential can kill a base class in these
+degrees, since the possible source $u^2$ has nonzero $d_3$.
+The path sequence of $K$ then gives $H^5(K)=H^6(K)=0$ and
+$H^7(K)=\Z/2$ on the transgression of $\iota_3^2$. Indeed $d_4$
+vanishes on the square by the signed product rule and only $d_7$
+can dispose of it. Thus by K\"unneth the three displayed terms
+lie in summands $\Z/n,\Z/n,\Z/2$ on $R,\beta\times\iota_4,\Gamma_4$
+respectively, exhausting degree seven. The first component was
+computed in Theorem~\ref{preimage}. Over the second factor the
+fibration with fibre $F_N$ has total space $B\SU(N)$. Since
+$H^7(B\SU(N);\Z)=0$, the transgression hits $\Gamma_4$.
+
+To read the middle coordinate, let $q$ be the rational projective
+character on $B_N$ used to define $q_N$. Its reduction in
+$H^6(B_N;\Q/\Z)$ is $p^*\eta$ for a unique
+$\eta\in H^6(D\times K;\Q/\Z)$, since its restriction to the
+$5$-connected fibre $F_N$ reduces to zero. The coefficient
+boundary of $\eta$ is $\pm\kappa$. Here the normalization matters.
+Take an integral cocycle $a$ representing the invariant and an
+integral cochain $b$ with $db=p^*a$ restricting to a generator
+on $F_N$. Such a cochain is obtained by pulling back the
+primitive of the universal cocycle on the path space of $K(\Z,7)$
+along the relative Postnikov stage. Its fibre restriction is
+primitive by transgression in that path space. Write $a=dt$
+rationally. Then $b-p^*t$ represents $\pm q$, by restriction,
+since the base has zero rational cohomology in degrees six and
+seven. Reduction modulo $\Z$ gives the claim.
+
+On $\CP^1\times S^4$ take $T=L$ from the first factor, and on
+the second take a rank-two special unitary bundle $W$ with
+$c_2(W)=y$ of integral one. Put
+\[
+             V=L^{N/n}\oplus W\oplus\underline{\mathbb C}^{N-3}.
+\]
+The determinant identification gives a map to $BQ_N$, hence to
+$B_N$. With $x=c_1(L)$ the fourth coordinate is $y$ by
+\eqref{normal}. The central label is $\pm x\bmod n$, since
+making the transitions special unitary amounts to dividing
+them by local $n$th roots of the transitions of $T$.
+Thus the two coordinates of the base map factor separately
+through the two spheres. The mixed class $\beta\times\iota_4$
+has as its $\Q/\Z$ antecedent the product of the tautological
+label, included by $1\mapsto 1/n$, with $\iota_4$. This evaluates
+to $\pm1/n$ on the product, and both pure antecedents evaluate
+to zero. On the other hand, $\ch(V)=N+(N/n)x-y$ here. Hence
+\[
+            \int_{\CP^1\times S^4} q
+                  =\int_{\CP^1\times S^4}[(N+(N/n)x-y)e^{-x/n}]_6
+                  =1/n .
+\]
+It follows that the mixed coefficient is $\pm1\bmod n$.
+Both other components have order two, proving the formula up
+to overall sign.
+\end{proof}
+
+\subsection*{Consequences for the published calculation}
+Equation \eqref{missing} contradicts \cite[Lemma 4.4 Y.2,
+p.~4541]{Gu2} even with all integral reductions allowed. In the
+proof of Lemma 4.6 on pp.~4542--4543, surjectivity modulo two
+does hold. The use of Y.2 on p.~4543 selects the reduction of
+an integral class as the preimage in (4.11). Theorem~\ref{preimage}
+shows that no such choice is possible. The reduction on the
+target causes no problem. It is the lift on the source that
+fails. In particular (4.10) and the asserted integral permanence
+in Lemma 4.6 fail.
+
+Theorem~\ref{preimage} forces the nonzero pure component among the
+alternatives leading to \cite[(4.6), p.~4540]{Gu2}. Equation (4.6)
+is a relation on the total space. Proposition~\ref{mixed} computes
+the invariant on the base with an independent test for the mixed
+coefficient. In the integral sequence of (4.9) one can now read
+the missing differential directly. By naturality from the path
+sequence of $K$, $d_7(\iota_3^2)$ is the image of $e_N^*\Gamma_4$
+modulo $e_N H^3(B_N;\Z)$, the earlier $d_4$ image. It is nonzero
+since the integral square does not extend. By the formula for
+$\kappa$ its value in this quotient is
+$(n/2)\lambda_N^*R$. Proposition 4.7 on p.~4543 has zero pure
+restriction, so the lift in (4.18) on p.~4544 is obstructed
+already on the eight-skeleton. There $H^7$ is unchanged and
+$H^4=0$ leaves no other fourth coordinate.
+
+\subsection*{A second check using the cone}
+One can also check Proposition~\ref{nonzero} without the
+character evaluation, at the cost of using the cone. If
+$t=\ord(k_{M_0})$, then $k_{tM_0}=0$ by \eqref{blocks}.
+Since the fibre is $5$-connected, the transgression is the only
+obstruction to a section over $D_7$. Projectivizing and pulling
+back to $C_3(n)$ gives an actual representative of a generator.
+Thus $2n^3\mid tM_0$ by Proposition~\ref{den}, which forces
+$n\mid t$. Equation \eqref{base} gives the reverse divisibility.

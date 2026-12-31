@@ -1,0 +1,76 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{AWK}
+Benjamin Antieau and Ben Williams, \emph{The period-index problem for twisted
+  topological {$K$}-theory}, Geom. Topol. \textbf{18} (2014), no.~2,
+  1115--1148, \href{https://doi.org/10.2140/gt.2014.18.1115}{DOI
+  10.2140/gt.2014.18.1115}.
+
+\bibitem{AW6}
+\bysame, \emph{The topological period--index problem over 6-complexes}, J.
+  Topol. \textbf{7} (2014), no.~3, 617--640,
+  \href{https://doi.org/10.1112/jtopol/jtt042}{DOI 10.1112/jtopol/jtt042},
+  \href{https://arxiv.org/abs/1208.4430v3}{arXiv:1208.4430v3}.
+
+\bibitem{AWmin}
+\bysame, \emph{Unramified division algebras do not always contain {Azumaya}
+  maximal orders}, Invent. Math. \textbf{197} (2014), no.~1, 47--56,
+  \href{https://doi.org/10.1007/s00222-013-0479-7}{DOI
+  10.1007/s00222-013-0479-7}.
+
+\bibitem{AWA}
+\bysame, \emph{The topological period--index conjecture}, Math. Res. Lett.
+  \textbf{28} (2021), no.~5, 1307--1317,
+  \href{https://doi.org/10.4310/MRL.2021.V28.N5.A1}{DOI
+  10.4310/MRL.2021.V28.N5.A1}.
+
+\bibitem{AB}
+Michael~F. Atiyah and Raoul Bott, \emph{On the periodicity theorem for complex
+  vector bundles}, Acta Math. \textbf{112} (1964), 229--247,
+  \href{https://doi.org/10.1007/BF02391772}{DOI 10.1007/BF02391772}.
+
+\bibitem{BL}
+Enrique Becerra and Ernesto Lupercio, \emph{Regular bundles on orbifolds {II}:
+  ranks and obstructions}, Preprint,
+  \href{https://arxiv.org/abs/2610.02555v1}{arXiv:2610.02555v1}, 2026.
+
+\bibitem{Cartan}
+Henri Cartan, \emph{D{\'e}termination des alg{\`e}bres {$H_\ast(\pi,n;Z)$}},
+  S{\'e}minaire Henri Cartan \textbf{7} (1954--1955), no.~1, 1--24,
+  \href{https://www.numdam.org/item/SHC_1954-1955__7_1_A11_0/}{Expos{\'e} 11}.
+
+\bibitem{CG}
+Diarmuid Crowley and Xing Gu, \emph{The {$p$}-local topological period-index
+  problem in dimensions {$2p+2$} and below}, Preprint,
+  \href{https://arxiv.org/abs/2611.04265v1}{arXiv:2611.04265v1}, 2026.
+
+\bibitem{CGH}
+Diarmuid Crowley, Xing Gu, and Christian Haesemeyer, \emph{On the topological
+  period-index problem over 8-manifolds}, Preprint,
+  \href{https://arxiv.org/abs/1911.07206v1}{arXiv:1911.07206v1}, 2019.
+
+\bibitem{Gu1}
+Xing Gu, \emph{The topological period--index problem over 8-complexes, {I}}, J.
+  Topol. \textbf{12} (2019), no.~4, 1368--1395,
+  \href{https://doi.org/10.1112/topo.12119}{DOI 10.1112/topo.12119},
+  \href{https://arxiv.org/abs/1709.00787v3}{arXiv:1709.00787v3}.
+
+\bibitem{Gu2}
+\bysame, \emph{The topological period-index problem over 8-complexes, {II}},
+  Proc. Amer. Math. Soc. \textbf{148} (2020), no.~10, 4531--4545,
+  \href{https://doi.org/10.1090/proc/15112}{DOI 10.1090/proc/15112}.
+
+\bibitem{Karoubi}
+Max Karoubi, \emph{Twisted bundles and twisted {$K$}-theory}, Topics in
+  noncommutative geometry, Clay Math. Proc., vol.~16, Amer. Math. Soc.,
+  Providence, RI, 2012,
+  \href{https://arxiv.org/abs/1012.2512v1}{arXiv:1012.2512v1}, pp.~223--257.
+
+\end{thebibliography}

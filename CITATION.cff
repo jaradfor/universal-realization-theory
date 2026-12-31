@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite the individual Zenodo preprint, version and theorem number. The references identify the deposited editions."
+title: "Universal Realization Theory"
+authors:
+  - family-names: Forristal
+    given-names: Jarad
+url: "https://converge.fast/research/universal-realization-theory/"
+references:
+  - type: unpublished
+    title: "Sharp Topological Period–Index Bounds in Every Dimension"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25815517"
+    url: "https://converge.fast/research/universal-realization-theory/topological-period-index-problem/"

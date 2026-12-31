@@ -1,0 +1,92 @@
+\section{How many cells are necessary?}\label{size}
+Write $r_j$ for the positive generator of the virtual ranks
+on $X_{2j+1}$ and put $r_0=1$. Attaching even cells leaves the
+rank group unchanged, since the relative $K^1$ of an even disk
+pair is zero. Set $s_j=r_j/r_{j-1}$. By \eqref{edge} this is
+the order of the rank differential image on page $2j+1$.
+Although $r_j\mid R_j(n)$, bounds on these successive products
+alone need not give bounds on their ratios. We need a calculation
+on $X$ before comparing with $D$.
+
+\begin{lemma}\label{adams}
+If the twist is killed by $n$ and $\ell>1$ is congruent to one
+modulo $n$, then $s_j\mid\ell^j-1$.
+\end{lemma}
+\begin{proof}
+We apply the Adams multiplier of \cite[Section 3]{BL} in one
+weight. Choose a $\mu_n$-valued two-cocycle $c$ representing
+a label for the twist. For clarity, take the direct sum of the
+Grothendieck groups of bundles of defects $c^i$, indexed by
+$i\bmod n$. Tensor product adds weights. For a virtual bundle
+$W=A-B$ of weight one put
+\[
+ \lambda_t(W)=\frac{\sum_a[\Lambda^a A]t^a}
+                     {\sum_b[\Lambda^b B]t^b},
+ \qquad
+ \sum_{l\ge1}\psi^l(W)t^l
+           =-t\,\frac{(d/dt)\lambda_{-t}(W)}{\lambda_{-t}(W)}.
+\]
+Exterior powers of a direct sum give multiplicativity of
+$\lambda_t$, so this definition is independent of presentation.
+The series inverted have constant term one. The operations
+$\psi^l$ are integral and additive, of weight $l$, and on an
+ordinary line give its $l$th power. Thus on trivializations they
+are the ordinary Adams operations and preserve rank. This
+description agrees with the twisted operation of \cite[Section 6]{Karoubi}.
+
+Take $W$ of rank $r_{j-1}$ on $X_{2j}$. The class
+$\ell^j W-\psi^\ell W$ has the same twist, since $c^\ell=c$.
+Trivialize the pulled-back $\mu_n$-cocycle on each characteristic
+$(2j+1)$-disk by a $\mu_n$-valued cochain. Its $\ell$th power
+is the very same cochain, so on the boundary both terms use the
+same trivialization, even on $S^2$. On
+$\widetilde K^0(S^{2j})$ the operation acts by $\ell^j$, by
+the external product of $j$ Hopf generators. Hence the class
+has zero reduced component on each boundary. Its obstruction
+in the relative $K^1$ of the next pair vanishes by the disk
+description of Section~\ref{upper}. It extends with rank
+$(\ell^j-1)r_{j-1}$, as required.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{cells}]
+For a prime in the statement write $a=v_p(n)$ and take $\ell=1+n$.
+Then
+\[
+          v_p(s_j)\le v_p((1+n)^j-1)=a+v_p(j).
+\]
+Indeed raising to an exponent prime to $p$ preserves the valuation
+of the difference from one. At each subsequent $p$th power the
+linear term has strictly smallest valuation and increases it by
+one, since $p$ is odd or $a\ge2$. By \eqref{rank},
+$\prod_{j=1}^m s_j=\ind(\alpha)=R_m(n)$, so equality holds for
+each $j$. Thus $R_{j-1}(n)/r_{j-1}$ is an integer prime to $p$,
+using Theorem~\ref{main} on the skeleton for integrality.
+
+Choose a cellular label $X\to D$ for $\alpha$. The universal
+differential on $R_{j-1}(n)$ pulls back to $R_{j-1}(n)/r_{j-1}$
+times the differential on $r_{j-1}$. Its order therefore has
+$p$-part $p^{a+v_p(j)}$. Choose an ordinary integral representative
+of the universal differential image generator as in
+Theorem~\ref{rank-d}. Its pullback is torsion and represents the
+indicated page class. Passing to a subquotient cannot increase
+its order, so a multiple of this pullback has the required prime
+power order in ordinary cohomology. Here using a torsion
+representative on $D$ matters, since a torsion quotient by
+itself would not suffice.
+
+At least one such prime exists for $n>2$. Without a $(2j+1)$-cell
+this cohomology group vanishes, and without a $2j$-cell it is
+a subgroup of free cellular cochains. This forces all the stated
+cells and there must also be a vertex. The reduced cone of
+Section~\ref{cone} attains the count, with one more cell on
+wedging with the even sphere in exact dimension $2m+2$.
+\end{proof}
+
+At period two $v_2(3^j-1)=2+v_2(j)$ for even $j$, one more
+than needed. Even so the cell conclusion holds for $m\le3$.
+The initial rank loss is two, since the period is preserved on
+the three-skeleton and $R_1(2)=2$. At $m=2$ the final index
+then forces the second loss. At $m=3$ the last loss divides
+$3^3-1$ and is a power of two. Since $r_2\mid8$ and $r_3=16$,
+the losses must be $2,4,2$. The same pullback argument applies.
+We make no general assertion of minimality for period two.

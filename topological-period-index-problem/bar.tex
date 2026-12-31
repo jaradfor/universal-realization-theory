@@ -1,0 +1,167 @@
+\section{Homology of the second classifying space}\label{bar}
+Here we prove Lemma~\ref{exponent}. We give the part of Cartan's
+calculation \cite{Cartan} needed here, using the bar construction
+twice. The point of working with chains is to bound the exponent
+of the group itself. A bound on the successive quotients of a
+filtration would leave an extension problem.
+
+Use homological grading. Write $\Lambda$ for an exterior algebra
+and $\Gamma(x)$ for the divided power algebra on a positive
+even-degree element. Its basis $\gamma_l(x)$, $l\ge0$, has
+$\gamma_0=1$, $\gamma_1=x$ and
+$\gamma_i\gamma_j=\binom{i+j}{i}\gamma_{i+j}$. We use the
+differential $d\gamma_l(x)=(dx)\gamma_{l-1}(x)$ for $l\ge1$.
+
+\subsection*{The first bar construction}
+Let $G$ be the simplicial abelian group given by the nerve of
+$\Z/n$. Its normalized integral chains have the shuffle product
+followed by addition in $G$. In the usual inhomogeneous bar
+notation take
+\[
+ a=[1],\qquad b=\sum_{i=1}^{n-1}[i\mid1].
+\]
+The bar boundary gives $db=na$, since $[0]=0$. There is a
+quasi-isomorphism of augmented differential graded algebras
+\begin{equation}\label{firstbar}
+ A=\Lambda(a)\otimes\Gamma(b)\longrightarrow C_*(G),
+          \qquad |a|=1,\quad |b|=2,\quad da=0,\quad db=na .
+\end{equation}
+To see this, the shuffle product interleaves the entries with
+the permutation sign. The image of $\gamma_l(b)$ is
+\[
+ \sum_{1\le i_1,\ldots,i_l<n}
+        [i_1\mid1\mid i_2\mid1\mid\cdots\mid i_l\mid1].
+\]
+Indeed in the product of $l$ labelled blocks, cancel interleavings
+as soon as two blocks are open at once, by exchanging their closing
+entries. The entries are both $1$ and the signs are opposite.
+The remaining block orders give $l!$ times the displayed chain.
+Chains are free over $\Z$, so division here also proves the
+product and differential rules. Shuffling $a$ into the sum leaves
+just the initial insertion, since insertions on either side of each
+closing $1$ cancel.
+
+The positive homology of $A$ is $\Z/n$ on $a\gamma_l(b)$ in
+each degree $2l+1$. The same groups for $G$ follow from the
+periodic free resolution of the cyclic group, with alternating
+maps $g-1$ and $1+g+\cdots+g^{n-1}$ for a generator $g$.
+Exactness follows by comparing coefficients. To check the map,
+take the mod-$n$ one-cocycle $[i]\mapsto i$ and the integral
+two-cocycle $[i\mid j]\mapsto\lfloor(i+j)/n\rfloor$ on least
+nonnegative residues. The latter records the carry in addition.
+The cup product of the first with the $l$th power of the second,
+reduced modulo $n$, pairs to one with the displayed chain with
+initial $[1]$. Only $i_1=\cdots=i_l=n-1$ contributes.
+This proves \eqref{firstbar}.
+
+\subsection*{Passing to the second bar}
+The classifying space of $|G|$ is a model for $D$. In fact $|G|$
+is a connected topological group of type $K(\Z/n,1)$ and its
+universal bundle has contractible total space. Thus the reduced
+algebraic bar complex of $A$ computes $H_*(D;\Z)$. Here are
+details of the comparison. Take the bisimplicial classifying
+space with $q$th row $G^q$. The Eilenberg--Zilber shuffles
+$C_*(G)^{\otimes q}\to C_*(G^q)$ commute with adjacent
+multiplication by associativity of the shuffle, and with end
+augmentations and unit insertions. They are quasi-isomorphisms
+row by row. Normalizing the bar direction removes the unit
+insertions, leaving tensor powers of the augmentation ideal on
+the algebra side. Normalization is a direct summand construction,
+and the first-quadrant total complexes compute the same homology
+by the filtration by bar length. On the space side this is the
+homology of the diagonal by Eilenberg--Zilber. The same filtration
+permits substitution of \eqref{firstbar}, since all chain groups
+are free and bounded below.
+
+Work over $R=\Z_{(p)}$ and suppress scalar extension. For
+$p\nmid n$ the augmentation $A\to R$ is already a
+quasi-isomorphism and the reduced positive homology vanishes.
+Assume $p\mid n$. To evaluate the second bar complex we construct
+a free differential graded $A$-module resolution of $R$.
+
+\subsection*{An explicit resolution}
+Adjoin a divided power variable $u$ of degree two with $du=a$.
+Then $z=b-nu$ is closed. The change from $b$ to $z$ is invertible
+over $R$ by
+$\gamma_l(x+y)=\sum_{i=0}^l\gamma_i(x)\gamma_{l-i}(y)$.
+Write $y_0=z$ and choose unit multiples
+$y_i$ of $\gamma_{p^i}(z)$ recursively so that
+\[
+                       y_i^p=p y_{i+1}.
+\]
+This is possible since $(p^{i+1})!/((p^i)!)^p$ has valuation one.
+Monomials with all exponents less than $p$ form a basis, since
+the base-$p$ digits express each divided power up to a unit by
+the factorial valuation formula.
+
+Over $A\otimes\Gamma(u)$ adjoin, for $i\ge0$, exterior generators
+$w_i$ and divided power generators $v_i$ with
+\[
+\begin{array}{ll}
+ |w_i|=2p^i+1,     &dw_i=y_i,\\
+ |v_i|=2p^{i+1}+2, &dv_i=y_i^{p-1}w_i-pw_{i+1}.
+\end{array}
+\]
+These formulas give $d^2=0$. Call the resulting algebra $P$.
+As an $A$-module it is free on the monomials in the adjoined
+variables, and their differentials lower the total degree in
+those variables.
+
+We verify acyclicity in positive degrees. In the new coordinates
+$\Gamma(u)\otimes\Lambda(a)$ with $du=a$ has just the unit in
+homology, by pairing $\gamma_l(u)$ with $a\gamma_{l-1}(u)$.
+Modulo $p$ the remaining complex is a tensor product, over $i$,
+of complexes
+\[
+ \F_p[y_i]/(y_i^p)\otimes\Lambda(w_i)\otimes\Gamma(v_i),
+ \qquad dw_i=y_i,\quad dv_i=y_i^{p-1}w_i.
+\]
+In the alternating basis $\gamma_l(v_i),w_i\gamma_l(v_i)$ the
+maps away from the augmentation alternate between multiplication
+by $y_i$ and $y_i^{p-1}$. Their kernels and images agree at every
+positive step. Only finitely many factors affect any degree.
+The universal coefficient sequence now gives
+$H_s(P)/pH_s(P)=0$ for $s>0$. Finite generation over the local
+ring $R$ gives $H_s(P)=0$, and $H_0(P)=R$.
+
+Consequently the bar homology is computed by $R\otimes_A P$.
+For clarity, the one-sided bar resolution of $R$ has a
+contracting extra degeneracy before tensoring with $R$, obtained
+by putting the leading algebra entry inside the bar and inserting
+a unit in front. Like $P$ it is free on generators whose
+differentials involve earlier generators, ordered by total degree.
+Augmentation-preserving maps between these
+$A$-resolutions are constructed in both directions one generator
+at a time, since cycles in the augmentation kernel are boundaries.
+The same induction supplies homotopies to the identities for the
+composites. Tensoring preserves those homotopies.
+
+\subsection*{Reading the exponent}
+After tensoring, $du=0$ and each $y_i$ becomes a unit times
+$(-n)^{p^i}\gamma_{p^i}(u)$. In particular $y_i^{p-1}/p$ has
+coefficients in $R$, including at $p=2$. Make the triangular change
+\[
+ w'_{i+1}=w_{i+1}-(y_i^{p-1}/p)w_i\qquad(i\ge0).
+\]
+Then $dw'_{i+1}=0$, $dv_i=-p w'_{i+1}$ and $dw_0=-nu$.
+The factor $\Gamma(u)\otimes\Lambda(w_0)$ has positive homology
+only in degree $2j$, $j\ge1$, where it is $R/(nj)$ on
+$\gamma_j(u)$, since $u\gamma_{j-1}(u)=j\gamma_j(u)$.
+In each remaining factor $\Gamma(v_i)\otimes\Lambda(w'_{i+1})$
+the positive homology is killed by $p$. The K\"unneth short
+exact sequence for free complexes over a principal ideal domain
+splits as modules. Hence every contribution involving a positive
+degree from a remaining factor, including every torsion product,
+is killed by $p$. Moreover, the positive homology degrees of
+each such factor are odd, beginning at $2p^{i+1}+1$. The first
+possible extra contribution to even degree is the torsion
+product of degrees $2$ and $2p+1$, in degree $2p+4$. Two odd
+positive degrees already sum to more than $2p+2$. This proves
+the asserted decomposition of $H_{2j}(D;R)$ and its low-degree
+qualification, with no extension ambiguity.
+
+The same calculation over $\Q$ leaves only degree zero. The
+integral groups are of finite type, so in positive degrees they
+are finite. In degree $2j+1$ the integral cohomology is
+$\Ext^1_{\Z}(H_{2j}(D;\Z),\Z)$ by universal coefficients.
+The just computed cyclic factors give Lemma~\ref{exponent}.

@@ -1,0 +1,231 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{amssymb}
+\usepackage[letterpaper,textwidth=5.95in,textheight=8.78in,centering]{geometry}
+\usepackage[hidelinks,pdfauthor={Jarad Forristal},pdftitle={Sharp Topological Period-Index Bounds in Every Dimension},pdfsubject={Algebraic topology; topological period-index problem},pdfkeywords={Brauer group, period-index problem, twisted K-theory, projective unitary bundles, Atiyah-Hirzebruch spectral sequence, Postnikov invariants, mapping cones}]{hyperref}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\CP}{\mathbb {CP}}
+\newcommand{\U}{\mathrm U}
+\newcommand{\SU}{\mathrm {SU}}
+\newcommand{\PU}{\mathrm {PU}}
+\newcommand{\DD}{\mathcal D}
+\newcommand{\oo}{\mathcal O}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\ind}{\operatorname{ind}}
+\newcommand{\per}{\operatorname{per}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\hofib}{\operatorname{hofib}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Sq}{\operatorname{Sq}}
+\newcommand{\rk}{\operatorname{rank}}
+\setlength{\emergencystretch}{1em}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\begin{document}
+\lefthyphenmin=3\righthyphenmin=3
+\title[Sharp topological period--index bounds]{Sharp Topological Period--Index Bounds~in~Every~Dimension}
+\author{Jarad Forristal}
+\date{Preprint, version 1.0, 30 December 2026. \quad\href{https://doi.org/10.5281/zenodo.25815517}{10.5281/zenodo.25815517}}
+\subjclass[2020]{Primary 19L50, 55R40\string; Secondary 14F22, 55T25}
+\keywords{Brauer group, period--index problem, twisted $K$-theory, projective unitary bundles}
+\begin{abstract}
+For $m,n\ge1$ the greatest index of a topological Brauer class of
+period $n$ on a connected finite CW complex of dimension $2m+1$ or
+$2m+2$ is $n^m\prod_{p\mid n}p^{v_p(m!)}$. This proves sharpness
+of the Antieau--Williams bound at all primes. On the mapping cone of
+a power map of complex projective space we determine every projective
+unitary degree representing each multiple of the generating class.
+Pullback forces a fractional power in complex $K$-theory. Its last
+coefficient accounts for the factorial. These cones detect every rank
+differential for the universal Bockstein on $K(\Z/n,2)$ and split its
+image off the corresponding page target. For $n>2$ the reduced cone
+uses the fewest possible cells in the odd dimension. At period four
+the maximum in dimensions seven and eight is $128$. An integral
+transgression explains why a mod-two preimage in a previous
+calculation has no integral lift.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+Antieau and Williams asked whether their period--index bound is
+sharp when the period is prime to the relevant factorial
+\cite[Conjecture C]{AWA}. We prove sharpness for every period.
+The same power map that accounts for the factorial detects and
+splits the image of each rank differential for the universal
+Bockstein in twisted complex $K$-theory. The detecting space has just one cell in
+each dimension from two through the degree of the obstruction.
+
+Let $X$ be a connected finite CW complex. We use $\Br(X)=H^3(X;\Z)_{\rm tors}$.
+For a class
+$\alpha\in\Br(X)$, write $\DD_X(\alpha)$ for the set of
+positive integers $r$ for which a principal $\PU(r)$-bundle has
+obstruction $\alpha$ to lifting to $\U(r)$. We call $r$ a degree.
+The period is $\per(\alpha)=\ord(\alpha)$ and the index is
+$\ind(\alpha)=\gcd\DD_X(\alpha)$. The zero class has period one.
+All dimensions are real. For $m\ge0$ put
+\[
+                  R_m(n)=n^m\prod_{p\mid n}p^{v_p(m!)} .
+\]
+Here $v_p$ is the prime valuation and $R_0(n)=1$.
+
+\begin{theorem}[Sharp degrees]\label{main}
+Let $m,n\ge1$. In each of dimensions $2m+1$ and $2m+2$ the
+greatest index under divisibility at period $n$ is $R_m(n)$.
+\begin{enumerate}
+\item In each dimension one simply connected finite complex $X$ has
+$H^2(X;\Z)=0$, $H^3(X;\Z)=\langle a\rangle\simeq\Z/n$ and
+\begin{equation}\label{degrees}
+         \DD_X(ka)=R_m\bigl(n/\gcd(n,k)\bigr)\Z_{>0}
+                       \qquad(k\in\Z).
+\end{equation}
+\item For every $X$ of dimension at most $2m+2$ and every class of
+period $n$, all positive multiples of $R_m(n)$ occur as degrees.
+\end{enumerate}
+\end{theorem}
+
+The distinction between a gcd and an actual degree matters even
+at index two \cite[p.~55]{AWmin}. Thus the same number is also the
+largest possible minimum degree and the least positive degree that
+works everywhere. The proof of \eqref{degrees} does not use the
+upper bound.
+
+\subsection*{Why a power map sees the factorial}
+Let $C_m(n)$ be the mapping cone of
+\[
+ f_n\colon\CP^m\longrightarrow\CP^m,\qquad
+ [z_0:\cdots:z_m]\longmapsto[z_0^n:\cdots:z_m^n].
+\]
+The twist is trivial on the target projective space and on the
+contractible end of the cone. The difference of these
+trivializations is a line on the overlap. For the generator this
+forces a rank-$r$ bundle $E$ on the target to satisfy
+$f_n^*E\simeq L^{\oplus r}$, where $L=\oo(1)$. The pullback
+substitutes $(1+t)^n-1$ for $t=[L]-1$. Inverting over $\Q$ gives
+\[
+           [E]=r(1+t)^{1/n}\pmod{t^{m+1}} .
+\]
+The coefficient of $t^m$ is
+$r\prod_{i=0}^{m-1}(1-in)/(n^m m!)$. No prime of $n$ cancels
+in the numerator. The integral lattice is precisely the lattice
+of integral coefficients in this coordinate. Moreover the first
+rank clearing the denominator is already in the range in which
+stable isomorphisms can be cancelled.
+
+The even witness is $C_m(n)\vee S^{2m+2}$. For instance the
+generating classes on $C_1(4)\vee S^8$ and $C_3(4)\vee S^8$ have
+the same period and indices $4$ and $128$, respectively. The
+theorem computes an extremum. Its proof imposes no manifold or
+algebraic structure on the witnesses.
+
+\subsection*{A detector for each differential}
+Let $D=K(\Z/n,2)$ for $n>1$ and let $\beta$ be the integral
+Bockstein of the tautological class. We use the twisted
+Atiyah--Hirzebruch spectral sequence
+$E_2^{s,t}(X,\alpha)=H^s(X;K^t(*))$ with $d_r$ of bidegree
+$(r,1-r)$. Set
+\[
+ b_j(e)=R_j(e)/R_{j-1}(e)=e\prod_{p\mid e}p^{v_p(j)}
+                    \qquad (j\ge1).
+\]
+Choose a cellular map $c_j\colon C_j(n)\to D$ with $c_j^*\beta=a$.
+The coefficient sequence and $H^2(C_j(n);\Z)=0$ give a unique
+homotopy class of such maps.
+
+\begin{theorem}[Universal rank differentials]\label{rank-d}
+For the twist $k\beta$ on $D$, put $e=n/\gcd(n,k)$. For all $j\ge1$,
+\[
+ E_{2j+1}^{0,0}=R_{j-1}(e)\Z,\qquad
+ \ker d_{2j+1}^{0,0}=R_j(e)\Z,\qquad
+ |\im d_{2j+1}^{0,0}|=b_j(e).
+\]
+Pullback by $c_j$ is injective on the differential image. In
+the coordinate $\partial h^j$ on the cone, $h=c_1(\oo(1))$, one has
+up to the sign of the suspension
+\begin{equation}\label{value}
+ c_j^*d_{2j+1}^{0,0}\bigl(R_{j-1}(e)\bigr)
+       = R_{j-1}(e)n^j\binom{k/n}{j}\pmod{n^j}.
+\end{equation}
+For $\beta$, write $T_j=E_{2j+1}^{2j+1,-2j}(D,\beta)$ and
+$I_j=\im d_{2j+1}^{0,0}$. Then
+\[
+ T_j=I_j\oplus\ker(c_j^*),\qquad
+ c_j^*I_j=(\Z/n^j)[nj]\subset H^{2j+1}(C_j(n);\Z)=\Z/n^j .
+\]
+Here $[l]$ denotes the subgroup killed by $l$. The complement is
+killed by $\rad(n)=\prod_{p\mid n}p$. Any ordinary cohomology
+representative of a generator of $I_j$ generates a cyclic direct
+summand of $H^{2j+1}(D;\Z)$ of order $b_j(n)$.
+At each $p\mid n$ the differential for $\beta$ surjects onto
+the whole ordinary target after localization at $p$ for $j\le p+1$.
+\end{theorem}
+
+Detection need not imply splitting for a multiple. For $2\beta$
+on $K(\Z/4,2)$ the $d_3$ image has order two in
+$E_3^{3,-2}=\Z/4$ and admits no complement. For the generator,
+the theorem locates a summand on the specified page without
+assuming that the whole target is cyclic.
+
+\begin{theorem}[Cells of an extremal complex]\label{cells}
+Suppose $\dim X\le 2m+2$, $\per(\alpha)=n>2$ and
+$\ind(\alpha)=R_m(n)$. For each $p\mid n$ with $p$ odd or
+$v_p(n)\ge2$, $H^{2j+1}(X;\Z)$ contains an element of order
+$p^{v_p(n)+v_p(j)}$ for every $1\le j\le m$.
+In particular there must be cells in every dimension
+$2,\ldots,2m+1$. The minimum total cell counts in dimensions
+$2m+1$ and $2m+2$ are $2m+1$ and $2m+2$, respectively.
+\end{theorem}
+
+The point here is that equality is required only for the final
+index. In Section~\ref{size} we bound the successive losses on
+$X$ itself using Adams operations. A prime satisfying the hypothesis
+then detects every loss. At period two the same estimate loses a factor of two at even $j$.
+
+\subsection*{Relation to earlier work}
+Antieau and Williams developed the rank approach \cite{AWK}
+and computed the individual index through dimension six
+\cite[Theorems A and B]{AW6}. Their divisor \cite[Theorem A]{AWA}
+takes $d=m+1$ here; the full expression is attributed to them in
+\cite[Conjecture 1.6 of v3]{Gu1}. We prove extremal attainment for
+$d\ge2$. Below dimension three only period one occurs.
+Becerra and Lupercio \cite[Proposition 7.3 and Theorem 7.4]{BL}
+already give the common actual degree by taking the weight-one
+summand on a cyclic gerbe. Section~\ref{upper} gives a direct
+lifting proof of this upper bound. Appendix~\ref{bar} derives
+the required case of Cartan's homology calculation \cite{Cartan}.
+
+For odd primes $p$ and nontrivial $p$-power period, compare
+Crowley and Gu \cite[Theorems 1.5 and 1.8]{CG} through dimension
+$2p+2$, including surjectivity of the rank differentials through
+$j=p$. Theorem~\ref{rank-d} gives surjectivity one step further
+in this case, and a split subgroup for the generator at every
+period and on every odd page.
+Gu \cite[Theorem 1.7 of v3]{Gu1} proved the eight-dimensional
+upper bound and equality on the universal skeleton for $4\nmid n$.
+For $4\mid n$ our maximum is twice that asserted in
+\cite[Theorem 1.3 and Proposition 1.4, p.~4533]{Gu2}.
+The uniform exponent four is unchanged. Section~\ref{four} gives
+a small integral test. Section~\ref{comparison} computes the
+Postnikov invariant and identifies the mod-two preimages responsible
+for the discrepancy, independently of the cone calculation.
+
+\input{cone}
+\input{ranks}
+\input{comparison}
+\input{cells}
+\appendix
+\input{bar}
+\input{disclosure}
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

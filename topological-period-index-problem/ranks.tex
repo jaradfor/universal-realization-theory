@@ -1,0 +1,330 @@
+\section{The common degree and the rank filtration}\label{upper}
+
+We first produce a representative on the universal skeleton. This
+also provides the finite-dimensional twists needed below. Take for
+$D$ a CW model of finite type, for example the iterated simplicial
+classifying space of the finite cyclic group, finite in each
+simplicial degree. Write $X_s$ for the $s$-skeleton of a space $X$,
+empty for $s<0$.
+
+\begin{lemma}\label{exponent}
+The positive integral homology of $D$ is finite in each degree.
+For $j\ge1$ the groups $H_{2j}(D;\Z)$ and $H^{2j+1}(D;\Z)$
+are each isomorphic to
+\[
+                 \Z/b_j(n)\ \oplus\ V_j,
+                 \qquad \rad(n)V_j=0 .
+\]
+In particular both groups are killed by $b_j(n)$. The $p$-part
+of $V_j$ vanishes for $j\le p+1$.
+\end{lemma}
+The proof by divided powers is in Appendix~\ref{bar}. The
+annihilator is the input from Cartan's calculation used in
+\cite[Sections 3--4]{AWA}. The assertion about the remaining
+summands will also control the complement in Theorem~\ref{rank-d}.
+
+\subsection*{A lift of prescribed size}
+For $n\mid r$ consider the fibration
+\begin{equation}\label{central}
+ B\SU(r)\longrightarrow B_r=B(\SU(r)/\mu_n)
+                      \xrightarrow{\lambda_r}D .
+\end{equation}
+Here $\lambda_r$ classifies the lifting obstruction for the central
+subgroup $\mu_n$. Indeed the central extension gives a principal
+$B\mu_n$-fibration up to homotopy, whose classifying map is
+$\lambda_r$. Projectivizing a lift of a label
+$\xi\colon X\to D$ gives a $\PU(r)$-bundle with obstruction
+$\beta_n\xi$, by inclusion of the scalar cocycle in the circle.
+
+\begin{proposition}\label{lift}
+For $n>1$ the inclusion $D_{2m+2}\to D$ lifts up to homotopy
+along $\lambda_{R_m(n)}$.
+\end{proposition}
+\begin{proof}
+Rank $n$ suffices over $D_4$, since $B\SU(n)$ is $3$-connected.
+Suppose $j\ge2$ and a lift is given through dimension $2j$ in
+rank $r=R_{j-1}(n)\ge 2^{j-1}\ge j$. The next obstruction lies in
+\[
+                  H^{2j+1}(D;\pi_{2j}B\SU(r))
+                          =H^{2j+1}(D;\Z).
+\]
+The equality follows from the unitary sphere quotients and Bott
+periodicity. The base is simply connected.
+
+Recall why the whole base occurs here. Project the lift to the
+relative Postnikov stage retaining fibre homotopy groups through
+$2j-1$. It extends over $D$ since the higher groups of that fibre
+vanish. Lifting this section to the next stage amounts to
+nullhomotoping the classifying map for a $K(\Z,2j)$-fibration,
+so its obstruction is the displayed class. Vanishing gives a
+section of the next stage and hence a lift to the original space
+through dimension $2j+1$, since the remaining fibre is
+$2j$-connected. The previous choice on the $2j$-cells may change.
+
+Repetition of a block $l$ times gives a map $B_r\to B_{lr}$
+over $D$, acting identically on the central label. On the fibre
+group $\pi_{2j}$ it is multiplication by $l$, by direct sum of
+stable bundles. Naturality of the obstruction (equivalently,
+composition of the boundary maps on the attaching spheres)
+therefore multiplies it by $l$. Use $l=b_j(n)$ and
+Lemma~\ref{exponent}. In rank $lr=R_j(n)\ge j+1$,
+$\pi_{2j+1}B\SU(lr)=0$ by stable periodicity, so the lift extends
+over dimension $2j+2$. This proves the induction.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{main}]
+Every class killed by $n$ is $\beta_n\xi$ by the coefficient
+sequence. Make $\xi$ cellular, pull back Proposition~\ref{lift}
+and projectivize. Block repetition supplies every positive multiple
+of the degree, and trivial bundles suffice for $n=1$. This proves
+the common degree assertion, hence the gcd bound. Lemma~\ref{cut}
+and Proposition~\ref{den} give equality and the entire table
+\eqref{degrees} on the stated examples.
+\end{proof}
+
+Consequently the least exponent $s$ for which the index always
+divides the $s$th power of the period in these dimensions is
+$m+v_2(m!)$. Indeed $v_p(m!)\le v_2(m!)$ by the floor sum and
+period two forces equality.
+
+\subsection*{Regular bundles}
+A banded $\mu_n$-gerbe on a finite complex is described on a
+refinement by a $\mu_n$-valued two-cocycle $c$ of class
+$\xi\in H^2(X;\Z/n)$. A bundle has regular rank $nq$, $q>0$,
+if every fibre is $q$ copies of the regular representation.
+
+\begin{corollary}\label{gerbe}
+In either dimension of Theorem~\ref{main}, the largest minimum
+regular rank on such gerbes is $nR_m(n)$. On one gerbe the
+regular ranks are precisely its positive multiples.
+\end{corollary}
+\begin{proof}
+The character projections split a bundle into weights modulo $n$.
+In weight $k$ the transitions have scalar defect $c^k$.
+Conversely transitions with the same obstruction as $c^k$ can be
+put in this form by a scalar one-cochain after refinement. Thus
+regular rank $nq$ amounts to $q\in\DD_X(k\beta_n\xi)$ for every
+$k$. Each period divides $n$, so $q=R_m(n)$ works. Take the
+example of \eqref{degrees} and a label for $a$. Weight one forces
+$R_m(n)\mid q$.
+\end{proof}
+This proves sharpness in \cite[Theorem 7.4]{BL} and extends the
+order-two five-dimensional case of their Theorem 7.5.
+
+\subsection*{Twisted ranks on finite skeleta}
+We give details of the $K$-theory input to specify exactly what
+is being extended. Compare \cite[Proposition 2.21 and
+Lemmas 2.22--2.23]{AWK} and \cite{Karoubi}.
+Represent $\alpha$ by a circle two-cocycle $c$. The group
+$K^0_\alpha(X)$ on a finite complex is the group completion of
+bundles given by unitary transitions of defect $c$. Direct sums
+use this common defect. Scalar adjustment and projectivization
+in both directions show that
+\begin{equation}\label{rank}
+          \im(K^0_\alpha(X)\xrightarrow{\rk}\Z)
+                    =\ind(\alpha)\Z .
+\end{equation}
+A representative exists by Proposition~\ref{lift} and the proof
+of Theorem~\ref{main}. In the range $\dim X\le2r+1$, any positive
+virtual rank $r$ occurs as an actual degree, as in
+\cite[proof of Proposition 7.3]{BL}. Indeed, for a difference
+of bundles of ranks $b+r,b$ the fibrewise isometric injections of
+the second into the first form an ordinary bundle, since scalar
+defects cancel. Its complex Stiefel fibre is $2r$-connected by
+forgetting successive vectors. The smallest sphere has dimension
+$2r+1$. A section therefore exists, and the orthogonal complement
+has the original defect.
+
+Here is a construction of the relative groups used with
+\eqref{rank}. Choose a positive-rank bundle $Q$ of defect $c$.
+Use sections of the unitary automorphism bundles of $Q^{\oplus l}$,
+stabilized by adding identity blocks. Conjugation removes the
+scalar defect. For a subcomplex $A\subset X$, let $U_Q(X,A)$
+denote these sections equal to the identity on $A$, taking
+homotopy groups in the stable limit. Use $\pi_1 U_Q(X,A)$ in
+degree zero and $\pi_0 U_Q(X,A)$ in degree one.
+
+To check the degree-zero description, a projection $P$ on
+$Q^{\oplus 2l}$ with reference projection $P_0$ on the first
+$l$ copies gives the loop
+\[
+      t\longmapsto\exp(2\pi i tP)\exp(-2\pi i tP_0).
+\]
+The stabilized space of projections, adding one full and one zero
+block, maps by this formula to the based loop space of the stable
+unitary group by the Bott equivalence \cite{AB}. This formula
+commutes with conjugations. Fibrewise equivalences induce
+equivalences on section spaces here, as follows by extension over
+successive cells applied to the homotopy fibres. Equivalently use
+the stable limits over each cell and its boundary, since the
+connectivities of the finite approximations tend to infinity.
+On $X$ the projection represents
+$[\im P]-[Q^{\oplus l}]$. Every bundle of defect $c$ embeds in a
+finite sum of $Q$ by local injections and a partition of unity,
+since the Hom bundle is ordinary. Taking complements represents
+every difference in the displayed form. Stable equality gives
+a homotopy of projections after adding full and zero blocks.
+One can complement the common stabilizing bundle to a sum of
+copies of $Q$, then rotate isomorphic embeddings through a spare
+orthogonal summand. Thus the absolute group is the group
+completion used in \eqref{rank}.
+
+Restriction of sections to a subcomplex has the homotopy lifting
+property by the relative homotopy extension property. The
+resulting exact sequences of homotopy groups are two-periodic by
+Bott periodicity, using the external Bott product. Explicitly for
+a unitary $U$ the product with the reduced Hopf line is represented
+on $S^2$ by acting by $U$ on the Hopf summand and by the identity
+on its orthogonal complement, then multiplying by the inverse of
+the value at the basepoint. This based formula is again
+equivariant. It gives the fibrewise equivalence with the double
+loop space. The exact sequence continues cyclically through
+$\pi_0$ by this equivalence. Comparing $Q$ and $Q'$ with
+$Q\oplus Q'$ by block inclusion gives equivalences on the
+stabilized fibres and hence natural identifications. Pullback is
+therefore functorial. A change of identification of twist can
+tensor by a line, which acts trivially on the coefficient groups.
+
+For the pair $(X_s,X_{s-1})$ the relative sections are products
+of sections over characteristic disks fixed on their boundaries.
+Each disk trivializes the twist. Consequently the $E_1$ groups
+of the skeletal exact couple are cellular cochains with
+coefficients $K^t(*)$ (infinite cyclic for $t$ even, zero for
+$t$ odd), and the differential uses the ordinary
+incidence numbers by the disk boundary maps. Changes of frame
+act by the identity on coefficients. This gives the $E_2$ page
+and indexing of Section~1. For a finite-type infinite complex
+and a fixed entry on a finite page we may work on a sufficiently
+large finite skeleton. Indeed the cellular computation and then
+each passage to a kernel modulo an image use only finitely many
+neighboring entries. Restriction gives the same result on larger
+skeleta. This avoids any convergence assumption on $D$.
+
+\subsection*{The edge at a finite page}
+Suppress the twist, put $A_s^q=K^q_\alpha(X_s)$, and let
+$l$ forget the relative condition on
+$E_1^{s,t}=K_\alpha^{s+t}(X_s,X_{s-1})$. Write $\delta$ for the
+boundary into the next relative group. In terms of representatives
+on $E_1$, for $q=s+t$ one has $E_r^{s,t}=Z_r^{s,t}/B_r^{s,t}$ with
+\[
+ \begin{split}
+ Z_r^{s,t}&=l^{-1}\im\bigl(A_{s+r-1}^q\to A_s^q\bigr),\\
+ B_r^{s,t}&=\delta\ker\bigl(A_{s-1}^{q-1}\to A_{s-r}^{q-1}\bigr).
+ \end{split}
+\]
+Indeed these formulas start with all classes and zero boundaries.
+Lift $l(z)$ to $w$ on $X_{s+r-1}$. Then $\delta w$ represents
+$d_r z$, independently of the lift modulo the indicated target
+boundaries. Vanishing means $w$ may be corrected by a class zero
+on $X_s$ and extended one skeleton farther, giving $Z_{r+1}$.
+For incoming images, the possible classes on $X_{s-1}$ restrict
+on $X_{s-r}$ to the image of $l$, equivalently vanish on
+$X_{s-r-1}$. Their boundaries give $B_{r+1}$, completing the
+induction.
+
+Thus for a connected space and $r\ge2$ one has
+\begin{equation}\label{edge}
+ E_r^{0,0}(X,\alpha)=
+ \im\bigl(K^0_\alpha(X_{r-1})\longrightarrow K^0_\alpha(X_0)\bigr)
+ \ \subseteq\ \Z ,
+\end{equation}
+where constant ranks on the vertices are identified with $\Z$.
+No boundary enters column zero and extension over $X_1$ imposes
+constancy. In particular $E_3^{0,0}$ is the source before the
+first odd differential and $E_4^{0,0}$ is its kernel.
+
+\begin{proof}[Proof of Theorem~\ref{rank-d}]
+By Theorem~\ref{main}, on $D_{2i+1}$ and $D_{2i+2}$ the
+degree set for $k\beta$ is $R_i(e)\Z_{>0}$ for $i\ge1$.
+Necessity follows by pullback along $c_i$ and sufficiency by
+the common degree, since the order there divides $e$. In fact
+the order is $e$ by the same pullback. On $C_j(n)$ for $i\le j$
+the identical argument uses the subcone $C_i(n)$ and its
+inclusion in the appropriate skeleton. The cone generators
+restrict compatibly by the boundary construction. On a
+two-skeleton the twist vanishes. Equations \eqref{rank} and
+\eqref{edge} now give the stated domain and kernel on both
+spaces. The rank maps between them are the identity on these
+subgroups, so naturality identifies the differential images.
+
+For every $k$ the page target on the cone is its ordinary top
+cohomology by \eqref{cohom}. There are no outgoing differentials
+and earlier incoming odd differentials start in positive even
+columns, which vanish. Even differentials vanish by parity of
+coefficient rows.
+
+We compute the value there. Put $P=\CP^j$, $P'=\CP^{j-1}$ and
+$r=R_{j-1}(e)$. The $2j$-skeleton has the full target $P$ and
+the cylinder over $P'$. Assume $e>1$. Use the trivializations in
+Lemma~\ref{cut} with comparison line $L^k$. A twisted bundle in
+these coordinates consists of ordinary bundles on the two ends
+and an identification on the overlap after tensoring by this line,
+as follows by dividing the transitions by the two scalar cochains
+in that proof. On the target take the bundle $E$
+whose class is the truncation of $r(1+t)^{k/n}$ below $t^j$.
+It exists since $r\ge2^{j-1}\ge j$. On $P'$ its
+pullback is isomorphic to $(L^k)^{\oplus r}$ by cancellation,
+so a choice of this isomorphism realizes the rank on the
+$2j$-skeleton.
+
+The boundary over the remaining cylinder cell is, up to suspension
+sign, the class of these two bundles on $P$ identified on $P'$.
+Indeed trivialize on the top characteristic disk of $P$ and use
+the product with the interval. The two ends give the bundles
+$f_n^*E$ and $(L^k)^{\oplus r}$ in the same trivialization and
+the side gives the chosen identification. Gluing along the side
+computes the reduced class on the boundary sphere, exactly the
+relative disk boundary in the exact couple. Equivalently this
+is the suspension of the difference class in $K^0(P,P')$.
+This group injects into $K^0(P)$ since $K^1(P')=0$, and $t^j$
+is its Bott generator. Hence the coefficient is read off from
+\[
+             r(1+t)^k-[f_n^*E]
+                   =r n^j\binom{k/n}{j}t^j.
+\]
+The cellular boundary from the target $2j$-cell reduces the
+coefficient modulo $n^j$. This proves \eqref{value}. For $e=1$
+both sides are zero directly.
+
+Now take the generator and write $q=c_j^*\colon T_j\to\Z/n^j$.
+In ordinary cohomology the page is represented by $Z_{2j+1}/B_2$
+modulo $B_{2j+1}/B_2$. Ordinary restriction takes every earlier
+boundary to zero, so induces $q$.
+
+The homology generator of $H_{2j}(C_j(n);\Z)=\Z/n^j$ comes
+from the target projective space. There $c_j$ extends, up to
+homotopy, to a map $\rho\colon\CP^\infty\to D$ classified by a
+multiple of reduction of $h$. This map respects addition up to
+homotopy since its defining class is primitive. If $z_i$ is
+dual to $h^i$ on $\CP^\infty$, tensor product of lines gives
+$z_1z_{j-1}=jz_j$ by the binomial formula. Hence
+$nj\rho_*z_j=0$, since $n\rho_*z_1=0$. By naturality of
+universal coefficients, $nj$ kills the ordinary cohomology
+restriction as well. Both degree-$(2j+1)$ groups are the
+$\Ext^1$ of degree-$2j$ homology, all positive homology being
+torsion. Thus
+\[
+ q(I_j)\subseteq q(T_j)\subseteq(\Z/n^j)[nj],
+ \qquad \gcd(n^j,nj)=b_j(n).
+\]
+The equality of orders uses $v_p(j)\le j-1$. Detection forces
+both inclusions to be equalities. The retraction is
+\[
+                         (q|_{I_j})^{-1}q .
+\]
+
+Finally let $w\in H^{2j+1}(D;\Z)$ represent a generator of $I_j$.
+Its restriction has order $b_j(n)$, and Lemma~\ref{exponent}
+bounds its order by this same number. Ordinary restriction
+therefore splits off $\langle w\rangle$ by the same inverse
+formula. Its kernel is killed by $\rad(n)$. Indeed at each
+$p\mid n$ the group has just one indicated cyclic factor of
+order $p^{v_p(n)+v_p(j)}$ and otherwise factors of order $p$.
+If the indicated order exceeds $p$, the component of $w$ in
+that factor must generate it. If the order is $p$ the conclusion
+is immediate. The kernel on the page is a subquotient of this
+ordinary kernel. Finally for $j\le p+1$ the ordinary target
+already has $p$-part of order $p^{v_p(n)+v_p(j)}$ by
+Lemma~\ref{exponent}. The page and differential image have
+that same order locally, proving surjectivity there.
+\end{proof}
