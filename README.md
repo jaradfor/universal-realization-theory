@@ -6,28 +6,33 @@ The inverse problem asks which lists of measurements can come from an object. Th
 
 Jarad Forristal introduced and directs this emerging programme. The standalone paper below supplies a topological example.
 
-## Universal Realization Theory · Volumes 0–XI
+## Universal Realization Theory · Volumes 0–XIV
 
-Start with a puzzle about two choices. Follow it into geometry, where one class can have three different indices, or arithmetic, where two valid comparisons can be impossible to make simultaneously.
+[Volume XIV · The universal realization theorem](https://converge.fast/research/universal-realization-theory/#universal) asks whether one can prescribe every map between a family of varieties over ℚ and every rational point on each variety. A rational point gives a constant map from every object. The proposed theorem says that the composition rules for these constants are the only extra constraints on the finite data.
 
-[Reader · 187 pages](volumes/01-URT-0-XI-Reader.pdf) · [Complete papers · 835 pages](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf) · [Guides and original sources](https://zenodo.org/records/25815526/files/03-URT-0-XI-Papers-Guides-and-Sources.zip) · [Zenodo · v1.0](https://doi.org/10.5281/zenodo.25815526)
+[Theorems Δ and Δsim · pp. 1–2](https://converge.fast/research/universal-realization-theory/volumes/URT-XIV.pdf#page=1) · [Theorem Π · p. 25](https://converge.fast/research/universal-realization-theory/volumes/URT-XIV.pdf#page=25) · [Try the three-move example](https://converge.fast/research/#moves)
 
-These are proposed results by Jarad Forristal. I directed the research and used OpenAI ChatGPT and Codex extensively for discovery, proof development, checking, computation and writing. Independent human verification is pending.
+[Reader · 218 pages](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf) · [Complete papers · 970 pages](https://converge.fast/research/universal-realization-theory/complete-0-XIV.pdf) · [Guides and original sources](https://zenodo.org/records/25824013/files/03-URT-0-XIV-Papers-Guides-and-Sources.zip) · [Zenodo · v2.0](https://doi.org/10.5281/zenodo.25824013)
+
+These are proposed results. I develop the mathematics and use ChatGPT and Codex for discovery, proof development, checking, computation and writing. My review of Volumes XII–XIV is pending. Independent human verification is pending across the collection.
 
 | Volume | Individual paper | Reader | Start in the paper |
 | --- | --- | --- | --- |
-| 0 | [When Can the Same Choice Work Twice?](volumes/URT-0.pdf) | [p. 12](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=12) | [Simultaneous choice · p. 1](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=2) |
-| I | [One Brauer Class, Three Indices](volumes/URT-I.pdf) | [p. 22](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=22) | [Brauer realization · p. 2](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=20) |
-| II | [Which 2-Types Are Projective?](volumes/URT-II.pdf) | [p. 40](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=40) | [Postnikov stages · p. 2](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=169) |
-| III | [When Pairs Forget and Triples Remember](volumes/URT-III.pdf) | [p. 53](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=53) | [Compatibility and reconstruction · p. 5](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=253) |
-| IV | [Inclusions and Norms on Jacobians](volumes/URT-IV.pdf) | [p. 67](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=67) | [The first failing degrees · p. 2](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=371) |
-| V | [Prescribing All Maps and Brauer Indices](volumes/URT-V.pdf) | [p. 81](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=81) | [Parallel embeddings · p. 2](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=408) |
-| VI | [Every Pattern of Arithmetic Dependence](volumes/URT-VI.pdf) | [p. 95](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=95) | [Arithmetic dependence · p. 2](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=454) |
-| VII | [One Pair of Curves, Every Finite Nerve and Arithmetic Towers at Every Depth](volumes/URT-VII.pdf) | [p. 111](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=111) | [Arithmetic towers · p. 60](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=554) |
-| VIII | [Prescribing Brauer Evaluations, Indices and the Degrees of Closed Points](volumes/URT-VIII.pdf) | [p. 123](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=123) | [Local images · p. 1](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=588) |
-| IX | [Prescribing Integral Hodge Defects and the First Degree of Failure](volumes/URT-IX.pdf) | [p. 134](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=134) | [Integral Hodge classes · p. 1](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=628) |
-| X | [Extremal Indices on Manifolds from a Least Common Multiple to a Factorial](volumes/URT-X.pdf) | [p. 144](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=144) | [Manifold period–index bounds · p. 1](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=670) |
-| XI | [Every Regular Map, No Small Points. Finite Categories over the Rationals](volumes/URT-XI.pdf) | [p. 153](https://zenodo.org/records/25815526/files/01-URT-0-XI-Reader.pdf#page=153) | [Finite categories · p. 1](https://zenodo.org/records/25815526/files/02-URT-0-XI-Complete-Papers.pdf#page=818) |
+| 0 | [When Can the Same Choice Work Twice?](volumes/URT-0.pdf) | [p. 14](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=14) | [Simultaneous choice · p. 1](https://converge.fast/research/universal-realization-theory/volumes/URT-0.pdf#page=1) |
+| I | [One Brauer Class, Three Indices](volumes/URT-I.pdf) | [p. 24](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=24) | [Brauer realization · p. 2](https://converge.fast/research/universal-realization-theory/volumes/URT-I.pdf#page=2) |
+| II | [Which 2-Types Are Projective?](volumes/URT-II.pdf) | [p. 42](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=42) | [Postnikov stages · p. 2](https://converge.fast/research/universal-realization-theory/volumes/URT-II.pdf#page=2) |
+| III | [When Pairs Forget and Triples Remember](volumes/URT-III.pdf) | [p. 55](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=55) | [Compatibility and reconstruction · p. 5](https://converge.fast/research/universal-realization-theory/volumes/URT-III.pdf#page=5) |
+| IV | [Inclusions and Norms on Jacobians](volumes/URT-IV.pdf) | [p. 69](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=69) | [The first failing degrees · p. 2](https://converge.fast/research/universal-realization-theory/volumes/URT-IV.pdf#page=2) |
+| V | [Prescribing All Maps and Brauer Indices](volumes/URT-V.pdf) | [p. 83](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=83) | [Parallel embeddings · p. 2](https://converge.fast/research/universal-realization-theory/volumes/URT-V.pdf#page=2) |
+| VI | [Every Pattern of Arithmetic Dependence](volumes/URT-VI.pdf) | [p. 97](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=97) | [Arithmetic dependence · p. 2](https://converge.fast/research/universal-realization-theory/volumes/URT-VI.pdf#page=2) |
+| VII | [One Pair of Curves, Every Finite Nerve and Arithmetic Towers at Every Depth](volumes/URT-VII.pdf) | [p. 113](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=113) | [Arithmetic towers · p. 60](https://converge.fast/research/universal-realization-theory/volumes/URT-VII.pdf#page=60) |
+| VIII | [Prescribing Brauer Evaluations, Indices and the Degrees of Closed Points](volumes/URT-VIII.pdf) | [p. 125](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=125) | [Local images · p. 1](https://converge.fast/research/universal-realization-theory/volumes/URT-VIII.pdf#page=1) |
+| IX | [Prescribing Integral Hodge Defects and the First Degree of Failure](volumes/URT-IX.pdf) | [p. 136](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=136) | [Integral Hodge classes · p. 1](https://converge.fast/research/universal-realization-theory/volumes/URT-IX.pdf#page=1) |
+| X | [Extremal Indices on Manifolds from a Least Common Multiple to a Factorial](volumes/URT-X.pdf) | [p. 146](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=146) | [Manifold period–index bounds · p. 1](https://converge.fast/research/universal-realization-theory/volumes/URT-X.pdf#page=1) |
+| XI | [Every Regular Map, No Small Points. Finite Categories over the Rationals](volumes/URT-XI.pdf) | [p. 155](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=155) | [Finite categories · p. 1](https://converge.fast/research/universal-realization-theory/volumes/URT-XI.pdf#page=1) |
+| XII | [From Arithmetic Reconstruction to Universal Computation](volumes/URT-XII.pdf) | [p. 164](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=164) | [Reconstruction and computation · p. 3](https://converge.fast/research/universal-realization-theory/volumes/URT-XII.pdf#page=3) |
+| XIII | [Prescribing All Maps and All Rational Points](volumes/URT-XIII.pdf) | [p. 173](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=173) | [Maps and rational points · p. 2](https://converge.fast/research/universal-realization-theory/volumes/URT-XIII.pdf#page=2) |
+| XIV | [Realizing Finite Categories and Rational Points Beyond the Étale–Brauer–Manin Obstruction](volumes/URT-XIV.pdf) | [p. 181](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf#page=181) | [Universal realization theorem · p. 1](https://converge.fast/research/universal-realization-theory/volumes/URT-XIV.pdf#page=1) |
 
 ### Questions and claims
 
@@ -55,9 +60,15 @@ These are proposed results by Jarad Forristal. I directed the research and used 
 
 **[XI · Finite categories](volumes/URT-XI.pdf)** — Assuming HF, the paper proposes realizing any nonempty finite category by all regular maps over ℚ between the constructed varieties, with no closed points up to a prescribed degree. Both existence theorems use HF.
 
+**[XII · Reconstruction and computation](volumes/URT-XII.pdf)** — Theorem F separates passing every finite inspection from making one choice that works globally. The common-pencil application in Theorem N assumes Diophantine definability of the integers in the rationals.
+
+**[XIII · Maps and rational points](volumes/URT-XIII.pdf)** — Theorem K gives the constant-map criterion for a finite diagram. Its varieties come from covers of powers of one fixed curve. Theorem O explains a limitation of these particular models under descent.
+
+**[XIV · Universal realization theorem](volumes/URT-XIV.pdf)** — Theorems Δ and Δsim give the realization and compatibility criteria. Appendix B treats nested arithmetic tests. Appendix C encodes computation on a fixed variety by letting a rectangle of equations grow.
+
 Volumes I and X discuss an oriented period-four calculation that conflicts with a published bound in dimension eight. The discrepancy needs independent review.
 
-For citations use the [collection DOI](https://doi.org/10.5281/zenodo.25815526), volume numeral and page printed in the individual paper. The reader and the combined PDF use different pagination. The standalone paper below has its own DOI.
+For citations use the [collection DOI](https://doi.org/10.5281/zenodo.25824013), volume numeral and page printed in the individual paper. The reader and the combined PDF use different pagination. The standalone paper below has its own DOI.
 
 ## Standalone preprint · Sharp Topological Period–Index Bounds in Every Dimension
 
