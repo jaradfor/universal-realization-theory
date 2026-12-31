@@ -14,7 +14,7 @@ Jarad Forristal introduced and directs this emerging programme. The standalone p
 
 [Reader · 218 pages](https://converge.fast/research/universal-realization-theory/reader-0-XIV.pdf) · [Complete papers · 970 pages](https://converge.fast/research/universal-realization-theory/complete-0-XIV.pdf) · [Guides and original sources](https://zenodo.org/records/25824013/files/03-URT-0-XIV-Papers-Guides-and-Sources.zip) · [Zenodo · v2.0](https://doi.org/10.5281/zenodo.25824013)
 
-These are proposed results. I develop the mathematics and use ChatGPT and Codex for discovery, proof development, checking, computation and writing. My review of Volumes XII–XIV is pending. Independent human verification is pending across the collection.
+I develop the mathematics and have contributed directly to nearly every proof across these preprints. I use Codex mainly to check arguments, look for counterexamples and construct adversarial examples. AI assistance also helped develop some arguments, run calculations and draft material. My further review of Volumes XII–XIV is pending. The collection awaits independent human review.
 
 | Volume | Individual paper | Reader | Start in the paper |
 | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ python3 -B period_index.py 4 8
 
 The rows give 4, 32 and 128. The first calculation uses repeated gcds to keep the relevant part of each factorial. The second forms successive rational binomial coefficients of exponent 1/n and clears all their denominators. The agreement checks numerical instances of the formula. It does not verify the K-theoretic comparison, construct bundles or prove sharpness.
 
-Jarad Forristal directed this research. OpenAI ChatGPT and Codex contributed extensively to conjectures, proofs, code, writing and internal checks across the programme. The results are proposed proofs awaiting independent human verification.
+Jarad Forristal develops the mathematics and contributes directly to the proofs. He uses Codex chiefly to check arguments, look for counterexamples and construct examples that stress-test claims. AI assistance also contributed to some arguments, calculations and drafts. The preprints await independent human review.
 
 ## Rebuild and inspect
 
